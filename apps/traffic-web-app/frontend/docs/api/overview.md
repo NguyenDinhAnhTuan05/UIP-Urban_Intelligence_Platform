@@ -176,7 +176,7 @@ Get accident data.
       },
       "timestamp": "2024-01-15T09:15:00Z",
       "cameraId": "CAM_001",
-      "detectedBy": "yolov8",
+      "detectedBy": "yolox",
       "confidence": 0.92,
       "affectedLanes": 2,
       "estimatedDuration": 45,
@@ -216,7 +216,7 @@ Get specific accident details.
   "timestamp": "2024-01-15T09:15:00Z",
   "resolvedAt": null,
   "cameraId": "CAM_001",
-  "detectedBy": "yolov8",
+  "detectedBy": "yolox",
   "confidence": 0.92,
   "vehiclesInvolved": [
     {
@@ -404,7 +404,7 @@ Get citizen report status.
   "status": "verified",
   "submittedAt": "2024-01-15T10:32:00Z",
   "verifiedAt": "2024-01-15T10:35:00Z",
-  "verificationMethod": "yolov8",
+  "verificationMethod": "yolox",
   "confidence": 0.88,
   "location": {
     "type": "Point",

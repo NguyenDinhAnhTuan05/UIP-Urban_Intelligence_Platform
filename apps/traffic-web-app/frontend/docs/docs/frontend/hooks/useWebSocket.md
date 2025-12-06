@@ -4,7 +4,7 @@ title: useWebSocket Hook
 description: React hook for WebSocket connection management with auto-reconnection
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ React hook for WebSocket connection management with automatic reconnection, hear
 ## Overview
 
 The `useWebSocket` hook provides comprehensive WebSocket connection management:
+
 - Automatic connection establishment
 - Configurable reconnection with exponential backoff
 - Heartbeat ping/pong for connection health
@@ -95,6 +96,7 @@ function TrafficMonitor() {
 ## Features
 
 ### Automatic Reconnection
+
 - Exponential backoff starting from `reconnectInterval`
 - Maximum delay capped at 30 seconds
 - Configurable max attempts (default: infinite)
@@ -108,11 +110,13 @@ const getReconnectDelay = useCallback(() => {
 ```
 
 ### Heartbeat System
+
 - Periodic ping messages to detect stale connections
 - Configurable interval (default: 10 seconds)
 - Automatic restart on reconnection
 
 ### Message Routing
+
 Handles different message types and updates Zustand store:
 
 | Message Type | Store Action | Description |
@@ -125,7 +129,9 @@ Handles different message types and updates Zustand store:
 | `pattern_change` | `setPatterns` | Traffic pattern updates |
 
 ### Notifications
+
 Critical events trigger toast notifications:
+
 - Accident alerts (high priority)
 - AQI warnings (moderate priority)
 - Connection status changes

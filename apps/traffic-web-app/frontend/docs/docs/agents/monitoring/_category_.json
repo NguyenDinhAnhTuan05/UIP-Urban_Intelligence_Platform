@@ -1,8 +1,8 @@
 {
-  "label": "Monitoring",
-  "position": 10,
-  "link": {
-    "type": "generated-index",
-    "description": "Agents for health monitoring, performance metrics, and data quality validation."
-  }
+    "label": "Monitoring",
+    "position": 10,
+    "link": {
+        "type": "generated-index",
+        "description": "Agents for health monitoring, performance metrics, and data quality validation."
+    }
 }

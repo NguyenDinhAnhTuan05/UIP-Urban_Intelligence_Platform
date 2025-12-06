@@ -4,7 +4,7 @@ title: Types Index
 description: Centralized TypeScript type definitions for the frontend application
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Centralized TypeScript type definitions and interfaces for the entire frontend a
 ## Overview
 
 The types index defines data structures for:
+
 - Core entities (Camera, Weather, AirQuality, Accident, TrafficPattern)
 - Geospatial data (Location, Coordinates)
 - WebSocket messages
@@ -294,6 +295,7 @@ function handleMessage(message: WebSocketMessage) {
 ## Backend Compatibility
 
 Many interfaces include optional properties for backend compatibility:
+
 - `lat`/`lng` as alternatives to `latitude`/`longitude`
 - `cameraName` as alternative to `name`
 - `dateObserved`/`dateModified` for NGSI-LD timestamps

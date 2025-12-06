@@ -4,7 +4,7 @@ title: GraphInvestigator Agent
 description: Multimodal incident analysis with GraphRAG and computer vision
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Advanced AI agent combining GraphRAG (Graph Retrieval-Augmented Generation) with
 ## Overview
 
 The GraphInvestigator integrates three intelligence sources:
+
 1. **Internal LOD Data** (Stellio + Neo4j): Entity relationships and semantic context
 2. **Computer Vision** (Gemini Flash 2.0): Visual hazard detection from camera streams
 3. **External Intelligence** (Tavily Search API): Real-world news and context
@@ -56,18 +57,21 @@ graph TD
 ## Core Capabilities
 
 ### 1. Internal LOD Data Analysis
+
 - Entity relationships and semantic context from knowledge graph
 - Real-time traffic patterns, weather, air quality correlations
 - Historical incident database with similarity matching
 - Graph traversal for multi-hop relationship discovery
 
 ### 2. Computer Vision (Gemini Flash 2.0)
+
 - Visual hazard detection from camera streams
 - Vehicle type identification and damage assessment
 - Road condition analysis (wet, icy, debris)
 - Multimodal reasoning with text + image inputs
 
 ### 3. External Intelligence (Tavily Search)
+
 - Real-world news and social media context
 - Weather alerts and road closure information
 - Similar incident reports from other sources

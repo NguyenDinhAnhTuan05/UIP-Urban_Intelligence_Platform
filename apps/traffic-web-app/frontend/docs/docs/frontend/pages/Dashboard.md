@@ -4,7 +4,7 @@ title: Dashboard Page
 description: Main traffic monitoring interface integrating map, sidebar, and analytics
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Main traffic monitoring interface integrating traffic map, sidebar controls, and
 ## Overview
 
 The Dashboard page is the primary interface for the Urban Intelligence Platform, orchestrating:
+
 - Real-time traffic map with 8+ overlay layers
 - Sidebar with filters, layer controls, and AI agent panels  
 - Analytics dashboard with charts and metrics
@@ -76,11 +77,13 @@ const Dashboard: React.FC = () => {
 ## Features
 
 ### Loading States
+
 - Animated spinner during initial data load
 - Gradient background with pulse animation
 - Progress indicators for initialization
 
 ### Error Handling
+
 - Error state display with retry button
 - Error icon and descriptive message
 - Graceful degradation when data load fails

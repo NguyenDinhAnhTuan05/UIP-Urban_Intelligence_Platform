@@ -4,7 +4,7 @@ title: Citizen Report Types
 description: TypeScript interfaces for crowdsourced citizen reports
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ TypeScript type definitions and interfaces for citizen science crowdsourced repo
 ## Overview
 
 This module defines all data structures for:
+
 - Report types (5 categories)
 - Report statuses (3 states)
 - Full report interface with metadata

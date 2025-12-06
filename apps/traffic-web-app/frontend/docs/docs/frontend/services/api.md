@@ -4,7 +4,7 @@ title: API Service
 description: Axios-based HTTP client for all backend REST endpoints
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Axios-based HTTP client providing typed API methods for all backend endpoints wi
 ## Overview
 
 The API service provides a comprehensive REST client for the traffic backend:
+
 - 12 endpoint groups covering all data types
 - In-memory caching with configurable TTL
 - Automatic retry on server errors

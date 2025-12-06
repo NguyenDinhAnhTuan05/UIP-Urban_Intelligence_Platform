@@ -4,7 +4,7 @@ title: EcoTwin Agent
 description: Environmental health advisor with AQI dispersion modeling and personalized recommendations
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ AI-powered environmental health advisor providing personalized recommendations b
 ## Overview
 
 The EcoTwin Agent acts as a digital twin for urban environmental health monitoring, combining:
+
 - Gaussian plume dispersion modeling for pollutant spread prediction
 - Google Gemini AI for personalized health advice
 - NGSI-LD entity generation for real-time visualization
@@ -50,24 +51,28 @@ graph TD
 ## Core Capabilities
 
 ### 1. Air Quality Dispersion Simulation
+
 - Gaussian plume model for pollutant dispersion
 - Wind direction and speed integration
 - Temperature inversion layer detection
 - Multi-pollutant tracking (PM2.5, PM10, NO2, O3, CO, SO2)
 
 ### 2. Personalized Health Advice (Gemini Pro AI)
+
 - Vulnerable population profiling (elderly, children, asthmatics)
 - Activity recommendations (outdoor exercise, window opening)
 - Protective measure suggestions (masks, air purifiers)
 - Natural language explanations in Vietnamese and English
 
 ### 3. Environmental Forecast Publishing
+
 - Future AQI predictions (1-6 hours ahead)
 - NGSI-LD entity generation for visualization
 - Historical trend analysis
 - Confidence scoring
 
 ### 4. Citizen Report Integration
+
 - User-submitted health symptoms correlation
 - Crowdsourced air quality validation
 - Community health alerts

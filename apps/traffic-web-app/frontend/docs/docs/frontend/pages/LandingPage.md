@@ -4,7 +4,7 @@ title: LandingPage
 description: Marketing and onboarding entry point for new users
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Marketing and onboarding entry point showcasing platform features, technology st
 ## Overview
 
 The LandingPage orchestrates 6 major sections:
+
 1. **Hero Section**: Main CTA and navigation
 2. **Features Section**: 12 key platform capabilities
 3. **Technology Stack**: Backend/Frontend tech showcase
@@ -67,33 +68,39 @@ export default function LandingPage() {
 ## Sections
 
 ### HeroSection
+
 - Animated headline with gradient text
 - Primary CTA: "Start Monitoring"
 - Secondary CTA: "View Documentation"
 - Navigation links to other sections
 
 ### FeaturesSection
+
 - Grid of 12 feature cards
 - Icons from Lucide React
 - Hover animations
 - Categories: Monitoring, Analytics, AI, Integration
 
 ### TechnologyStack
+
 - Backend: Python, FastAPI, NGSI-LD, Stellio
 - Frontend: React, TypeScript, Leaflet, Zustand
 - Infrastructure: Docker, Kubernetes, Grafana
 
 ### DataModelsShowcase
+
 - NGSI-LD entity examples
 - Interactive JSON viewers
 - Entity relationship diagrams
 
 ### LiveDemoSection
+
 - Simulated real-time metrics
 - Animated counters
 - Mini dashboard preview
 
 ### Footer
+
 - Quick links navigation
 - Newsletter subscription
 - Social media links

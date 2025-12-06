@@ -4,7 +4,7 @@ title: TrafficMaestro Agent
 description: Predictive event-based congestion forecasting and traffic orchestration
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Proactive traffic management system that predicts congestion by correlating inte
 ## Overview
 
 The TrafficMaestro acts as a "conductor" orchestrating traffic flow optimization before problems occur, by:
+
 - Monitoring external events (concerts, sports, festivals)
 - Predicting congestion based on event attendance
 - Comparing with external traffic APIs (Mapbox, Google, TomTom)
@@ -65,6 +66,7 @@ graph TD
 ## Core Capabilities
 
 ### 1. External Event Monitoring
+
 - **Ticketmaster API**: Concerts, sports events, theater shows
 - **Google Calendar API**: Public holidays, school events
 - **Eventbrite API**: Conferences, festivals, community gatherings
@@ -72,6 +74,7 @@ graph TD
 - **Custom HCMC sources**: Local event calendars
 
 ### 2. Predictive Congestion Analysis
+
 - Event attendance estimation (venue capacity, ticket sales)
 - Historical pattern matching (similar past events)
 - Time-to-venue calculations with expected arrival curves
@@ -79,12 +82,14 @@ graph TD
 - Confidence scoring for predictions
 
 ### 3. External Traffic Benchmarking
+
 - **Mapbox Directions API**: Real-time route alternatives
 - **Google Maps Directions API**: Traffic layer comparison
 - **TomTom Traffic API**: Incident detection
 - Route duration forecasting
 
 ### 4. Preemptive Action Plans
+
 - Green wave optimization (adaptive signal timing)
 - Detour recommendations with capacity analysis
 - Public transit scaling suggestions
@@ -92,6 +97,7 @@ graph TD
 - Citizen push notifications
 
 ### 5. Timeline Visualization
+
 - Event timeline generation (before, during, after)
 - Impact heatmaps with severity coloring
 - Road segment congestion predictions

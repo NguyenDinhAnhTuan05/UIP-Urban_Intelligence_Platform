@@ -4,7 +4,7 @@ title: Backend Overview
 description: Express API server with WebSocket support for real-time traffic monitoring
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -65,23 +65,27 @@ graph TB
 ## Key Features
 
 ### RESTful API
+
 - **12 endpoint groups** covering all traffic data types
 - CORS-enabled for frontend integration
 - Request validation with structured error handling
 - YAML-driven configuration (`config/entities.yaml`)
 
 ### Real-Time Updates
+
 - WebSocket server for bidirectional communication
 - Topic-based pub/sub (cameras, weather, accidents, etc.)
 - Heartbeat mechanism with 30s timeout
 - Automatic reconnection handling
 
 ### AI Agents
+
 - **EcoTwin**: Environmental health advisor with AQI dispersion modeling
 - **GraphInvestigator**: Multimodal incident analysis with GraphRAG
 - **TrafficMaestro**: Predictive event-based congestion forecasting
 
 ### Multi-Database Integration
+
 - **Stellio**: NGSI-LD entities (primary data source)
 - **Neo4j**: Graph relationships and correlations
 - **Fuseki**: SPARQL queries and LOD enrichment

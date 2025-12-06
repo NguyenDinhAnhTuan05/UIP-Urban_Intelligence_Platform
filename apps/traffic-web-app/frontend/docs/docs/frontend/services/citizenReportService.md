@@ -4,7 +4,7 @@ title: Citizen Report Service
 description: API client for crowdsourced citizen report submissions
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Service class for communicating with the external Citizen Ingestion API (FastAPI
 ## Overview
 
 The CitizenReportService handles all citizen-contributed data:
+
 - Report submissions with photo uploads
 - Report retrieval with advanced filtering
 - Status updates (pending → verified/rejected)

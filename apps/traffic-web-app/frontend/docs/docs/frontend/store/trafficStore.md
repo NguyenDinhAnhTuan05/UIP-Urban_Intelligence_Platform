@@ -4,7 +4,7 @@ title: Traffic Store
 description: Centralized Zustand state management for the traffic application
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Centralized state management for the traffic application using Zustand with pers
 ## Overview
 
 The Traffic Store manages all application state:
+
 - Entity data (cameras, weather, air quality, accidents, patterns)
 - Derived data (pollutants, heatmaps, zones)
 - UI state (layer visibility, filters)

@@ -331,6 +331,7 @@ private async fetchAndBroadcastAll(isInitial: boolean): Promise<void> {
 ```
 
 Using `Promise.allSettled` ensures:
+
 - All fetches run in parallel
 - One failure doesn't stop others
 - Graceful degradation

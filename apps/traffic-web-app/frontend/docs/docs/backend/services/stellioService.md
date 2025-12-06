@@ -236,6 +236,7 @@ graph LR
 ```
 
 Exponential backoff formula:
+
 ```
 delay = retryDelay * 2^(attempt - 1)
 ```

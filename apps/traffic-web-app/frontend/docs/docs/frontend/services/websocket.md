@@ -4,7 +4,7 @@ title: WebSocket Service
 description: Real-time bidirectional communication client with auto-reconnection
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Service class managing real-time bidirectional communication with the backend, i
 ## Overview
 
 The WebSocketService provides:
+
 - Automatic reconnection with exponential backoff
 - Heartbeat mechanism for connection health
 - Topic-based message routing
@@ -77,6 +78,7 @@ connect(): void
 ```
 
 Features:
+
 - Prevents duplicate connections
 - Sets up event handlers (onopen, onmessage, onerror, onclose)
 - Starts heartbeat on successful connection
@@ -91,6 +93,7 @@ disconnect(): void
 ```
 
 Features:
+
 - Marks as intentional close (prevents reconnection)
 - Clears reconnect timers
 - Stops heartbeat

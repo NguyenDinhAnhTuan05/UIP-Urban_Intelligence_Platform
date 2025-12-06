@@ -223,6 +223,7 @@ flowchart LR
 ```
 
 Applied middleware in order:
+
 1. **CORS**: Cross-origin resource sharing
 2. **JSON Parser**: `express.json()` body parsing
 3. **Request Logger**: Winston logging

@@ -4,7 +4,7 @@ title: Docs Service
 description: Documentation content loader and navigation management
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Service for loading and managing documentation content from markdown files with 
 ## Overview
 
 The docsService provides:
+
 - Documentation navigation tree structure
 - Content loading from markdown files
 - Breadcrumb generation

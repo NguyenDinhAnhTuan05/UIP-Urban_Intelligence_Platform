@@ -4,7 +4,7 @@ title: DocsPage
 description: Documentation reader with sidebar navigation and markdown rendering
 ---
 
-{/* 
+{/*
 SPDX-License-Identifier: MIT
 Copyright (c) 2025 UIP Team
 */}
@@ -16,6 +16,7 @@ Interactive documentation page with Docusaurus-style navigation, markdown render
 ## Overview
 
 The DocsPage component provides a complete documentation reading experience:
+
 - Sidebar navigation with nested categories
 - Markdown content rendering with syntax highlighting
 - Table of contents (TOC) for current page
@@ -70,23 +71,27 @@ interface DocContent {
 ## Features
 
 ### Navigation
+
 - **Sidebar**: Collapsible sidebar with nested navigation items
 - **Breadcrumbs**: Path-based breadcrumb trail
 - **Prev/Next**: Sequential document navigation
 - **Mobile**: Responsive overlay sidebar on mobile
 
 ### Search
+
 - Real-time search with debounce
 - Search results dropdown with keyboard navigation
 - Result highlighting
 
 ### Content Rendering
+
 - Full Markdown support via `MarkdownRenderer`
 - Syntax highlighting for code blocks
 - Table rendering
 - Image optimization
 
 ### Theming
+
 - Light/Dark mode toggle
 - Persistent preference in localStorage
 - System preference detection

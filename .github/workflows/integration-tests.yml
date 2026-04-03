@@ -105,7 +105,7 @@ jobs:
             --cov-fail-under=${{ env.COVERAGE_THRESHOLD }}
       
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@v6
         with:
           files: ./coverage.xml
           flags: unittests
@@ -178,7 +178,7 @@ jobs:
       
       - name: Upload coverage to Codecov
         if: always()
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@v6
         with:
           files: ./coverage.xml
           flags: integration
